@@ -52,8 +52,8 @@ Complete each phase before expanding the project's scope. Store sample outputs a
 
 ### Phase 0 — Planning and Setup
 
-- [ ] Create a Git repository and write the README.
-- [ ] Set up Python, a virtual environment, and basic dependencies.
+- [X] Create a Git repository and write the README.
+- [X] Set up Python, a virtual environment, and basic dependencies.
 - [ ] Prepare a short doubles video that can be used for development.
 - [ ] Define the first camera setup and expected output.
 
@@ -274,3 +274,67 @@ Set numerical acceptance thresholds after collecting and reviewing representativ
 3. Install OpenCV and NumPy.
 4. Prepare a 10–30 second doubles match clip.
 5. Begin Phase 1: Video Processing.
+
+## Dataset
+
+### Badminton Stroke Recognition Dataset
+
+- Source: Mendeley Data
+- Version: 2
+- Published: December 14, 2026
+- Total Videos: 872
+- Number of Classes: 12
+- Dataset Size: 1.56 GB
+- Annotation: Video-level classification
+- License: CC BY 4.0
+- DOI: 10.17632/3sp4xntp34.2
+- URL: https://data.mendeley.com/datasets/3sp4xntp34/2
+
+### Action Classes
+
+| ID | Class |
+|---|---|
+| 0 | Forehand Clear |
+| 1 | Forehand Drive |
+| 2 | Forehand Drop |
+| 3 | Forehand Lift |
+| 4 | Forehand Net Shot |
+| 5 | Forehand Smash |
+| 6 | Backhand Clear |
+| 7 | Backhand Drive |
+| 8 | Backhand Drop |
+| 9 | Backhand Lift |
+| 10 | Backhand Net Shot |
+| 11 | Defence |
+
+### Dataset Preparation
+
+- [x] Identify a publicly available dataset.
+- [x] Download and extract the dataset.
+- [ ] Count videos in each action class.
+- [ ] Inspect video formats, resolutions, FPS, and durations.
+- [ ] Identify corrupted or duplicate videos.
+- [ ] Verify action labels.
+- [ ] Extract video frames.
+- [ ] Extract player pose and movement features.
+- [ ] Split the dataset into training, validation, and test sets.
+- [ ] Document dataset limitations.
+
+### Dataset Limitations
+
+- Videos contain different camera angles and recording conditions.
+- Labels are provided at the video level rather than individual frames.
+- Player identities and exact shot timestamps are not guaranteed.
+- Additional full-match recordings are required for doubles
+  formation and strategy analysis.
+- Third-party footage may require additional permissions
+  before redistribution.
+
+## Intended Use
+
+This project is developed for personal learning,
+non-commercial research, and badminton performance analysis.
+
+Raw video datasets will not be redistributed.
+Third-party materials must be used in accordance
+with applicable licenses and permissions.
